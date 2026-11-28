@@ -1,0 +1,6 @@
+[deps]
+AppellF1 = "233a95b6-ec87-4d75-8184-cfb389a6849c"
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+
+[sources]
+AppellF1 = {path = ".."}
